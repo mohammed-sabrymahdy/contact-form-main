@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form - Frontend Mentor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Success Toast -->
+    <div id="successToast" class="toast" role="alert" aria-live="polite">
+        <div class="toast-content">
+            <svg class="toast-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div>
+                <div class="toast-title">Message Sent!</div>
+                <div class="toast-message">Thanks for completing the form. We'll be in touch soon!</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="container">
+        <div class="form-card">
+            <h1 class="form-title">Contact Us</h1>
+
+            <div class="form-group-row">
+                <div class="form-group">
+                    <label for="firstName" class="form-label">
+                        First Name <span class="required">*</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="firstName" 
+                        name="firstName" 
+                        class="form-input"
+                        aria-invalid="false"
+                    >
+                    <p class="error-message" id="firstNameError" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName" class="form-label">
+                        Last Name <span class="required">*</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="lastName" 
+                        name="lastName" 
+                        class="form-input"
+                        aria-invalid="false"
+                    >
+                    <p class="error-message" id="lastNameError" role="alert"></p>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email" class="form-label">
+                    Email Address <span class="required">*</span>
+                </label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    class="form-input"
+                    aria-invalid="false"
+                >
+                <p class="error-message" id="emailError" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+                <fieldset class="fieldset">
+                    <legend class="form-label">
+                        Query Type <span class="required">*</span>
+                    </legend>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input 
+                                type="radio" 
+                                name="queryType" 
+                                value="general"
+                                aria-invalid="false"
+                            >
+                            <div class="radio-content">
+                                <div class="radio-circle"></div>
+                                <span>General Enquiry</span>
+                            </div>
+                        </label>
+
+                        <label class="radio-option">
+                            <input 
+                                type="radio" 
+                                name="queryType" 
+                                value="support"
+                                aria-invalid="false"
+                            >
+                            <div class="radio-content">
+                                <div class="radio-circle"></div>
+                                <span>Support Request</span>
+                            </div>
+                        </label>
+                    </div>
+                    <p class="error-message" id="queryTypeError" role="alert"></p>
+                </fieldset>
+            </div>
+
+            <div class="form-group">
+                <label for="message" class="form-label">
+                    Message <span class="required">*</span>
+                </label>
+                <textarea 
+                    id="message" 
+                    name="message" 
+                    rows="6" 
+                    class="form-input form-textarea"
+                    aria-invalid="false"
+                ></textarea>
+                <p class="error-message" id="messageError" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+                <label class="checkbox-label">
+                    <input 
+                        type="checkbox" 
+                        id="consent" 
+                        name="consent"
+                        class="checkbox-input"
+                        aria-invalid="false"
+                    >
+                    <div class="checkbox-custom">
+                        <svg class="checkbox-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </div>
+                    <span class="checkbox-text">
+                        I consent to being contacted by the team <span class="required">*</span>
+                    </span>
+                </label>
+                <p class="error-message" id="consentError" role="alert"></p>
+            </div>
+
+            <button type="button" id="submitBtn" class="submit-btn">
+                Submit
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
